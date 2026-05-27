@@ -1,0 +1,1 @@
+This is another sample text file for testing. It includes different content to show how multiple Document objects can be created and used in LangChain.

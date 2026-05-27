@@ -1,0 +1,1 @@
+This is a sample text file for testing the Document class in LangChain. It contains some example content to demonstrate how to create and use Document objects.
